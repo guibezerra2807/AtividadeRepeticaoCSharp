@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.AssemblyInfo.cs
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\bin\Debug\net10.0\atividadeRepetiçãoC#.exe
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\bin\Debug\net10.0\atividadeRepetiçãoC#.deps.json
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\bin\Debug\net10.0\atividadeRepetiçãoC#.runtimeconfig.json
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\bin\Debug\net10.0\atividadeRepetiçãoC#.dll
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\bin\Debug\net10.0\atividadeRepetiçãoC#.pdb
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.dll
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\refint\atividadeRepetiçãoC#.dll
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.pdb
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\atividadeRepetiçãoC#.genruntimeconfig.cache
+C:\Users\fic\Desktop\atividadeRepetiçãoC#\obj\Debug\net10.0\ref\atividadeRepetiçãoC#.dll
